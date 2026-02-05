@@ -1,1 +1,13 @@
+# Virtual Environment
 venv/
+.env
+
+# AI Models (Large Files)
+*.onnx
+*.bin
+*.pt
+voice/piper/
+
+# Python cache
+__pycache__/
+*.pyc
