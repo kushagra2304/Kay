@@ -1,0 +1,12 @@
+faster-whisper
+sounddevice
+scipy
+soundfile
+torch
+transformers
+accelerate
+sentence-transformers
+chromadb
+llama-cpp-python
+numpy
+pydub
