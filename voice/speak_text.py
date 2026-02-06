@@ -14,7 +14,7 @@ def speak(text):
         print(f"Kay says: {text}")
 
         engine.say(text)
-        engine.runAndWait()
+        engine.runAndWait()  
         engine.stop()
 
         #fully delete engine to prevent freeze
